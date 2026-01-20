@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Outputs gerados
+output/
+
+# Power BI temporários
+*.pbix
+
+# Sistema
+.DS_Store
+Thumbs.db
