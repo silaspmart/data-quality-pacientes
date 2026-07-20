@@ -1,6 +1,16 @@
 # 🩺 Data Quality Pipeline para Business Intelligence
 
-<img width="908" height="525" alt="image" src="https://github.com/user-attachments/assets/4bdf65ba-d3fb-4c1a-830c-83546fe1ebba" />
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/4bdf65ba-d3fb-4c1a-830c-83546fe1ebba"
+    width="650"
+    alt="Dashboard Power BI"
+  />
+</p>
+
+<p align="center">
+  <em>Dashboard desenvolvido a partir do dataset tratado pelo pipeline de Data Quality.</em>
+</p>
 
 Pipeline de preparação e qualidade de dados desenvolvido em **Python** utilizando **Pandas**, com foco na validação, tratamento e enriquecimento de dados de pacientes para consumo em **Power BI**.
 
